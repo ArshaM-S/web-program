@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Image Mapping</title>
+</head>
+<body>
+<img src="https://evybenitarp.wordpress.com/wp-content/uploads/2015/02/basic-shapes-colour-selected-e1423799093353.jpg"usemap="#image-map">
+<map name="image-map">
+    <area target=""alt=""title=""href="circle.html"coords="278,245,38,9"shape="rect">
+    <area target="" alt="" title="" href="triangle.html" coords="639,256,295,0" shape="rect">
+    <area target="" alt="" title="" href="square.html" coords="956,251,649,0" shape="rect">
+</map>
+</body>
+</html>
